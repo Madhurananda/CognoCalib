@@ -4,8 +4,6 @@
 [![Python](https://img.shields.io/badge/Python-3.10+-green.svg)]()
 [![Status](https://img.shields.io/badge/Research-Reproducible-success.svg)]()
 
-**Neuropsychologically Calibrated Diagnostic Relabelling for Automatic Speech-Based Cognitive Assessment**
-
 ---
 
 ## Overview
@@ -14,11 +12,19 @@ CognoCalib is an open-source framework for neuropsychologically calibrated diagn
 
 This repository accompanies the study:
 
-**"Superior Automatic Speech-Based Cognitive Assessment Using Neuropsychologically Calibrated Diagnostic Labels"**
+**Improved automatic speech-based cognitive assessment using neuropsychologically calibrated diagnostic labels**
 
 The project investigates whether diagnostic labels reconstructed from objective neuropsychological performance can improve automatic speech-based detection of cognitive impairment when original diagnostic annotations are uncertain, noisy, or clinically unverified.
 
 The framework introduces several neuropsychologically informed relabelling strategies that reconstruct diagnostic labels from cognitive-domain performance (Attention, Executive Function, and Memory) and evaluates their impact on downstream speech-based classification models.
+
+<p align="center">
+<img width="1287" height="1013" alt="sortLabels_sum" src="https://github.com/user-attachments/assets/496468d2-b204-4a19-aac6-cf03494bc964" />
+</p>
+
+<p align="center">
+Overview of CognoCalib. Diagnostic labels are reconstructed from neuropsychological performance before training speech-based cognitive assessment models.
+</p>
 
 ---
 
@@ -314,7 +320,7 @@ If you use this repository, please cite:
 
 ```bibtex
 @article{YOUR_PAPER,
-  title={Superior Automatic Speech-Based Cognitive Assessment Using Neuropsychologically Calibrated Diagnostic Labels},
+  title={{Improved automatic speech-based cognitive assessment using neuropsychologically calibrated diagnostic labels}},
   author={...},
   journal={...},
   year={2026}
