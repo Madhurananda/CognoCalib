@@ -319,10 +319,10 @@ Researchers interested in accessing the original datasets should consult the rel
 If you use this repository, please cite:
 
 ```bibtex
-@article{YOUR_PAPER,
-  title={{Improved automatic speech-based cognitive assessment using neuropsychologically calibrated diagnostic labels}},
-  author={...},
-  journal={...},
+@article{pahar2026improved,
+  title={Improved automatic speech-based cognitive assessment using neuropsychologically calibrated diagnostic labels},
+  author={Pahar, Madhurananda and Illingworth, Caitlin and Hampshire, Adam and Hellyer, Peter J and Hampshire, Agata J and Blackburn, Daniel and Venneri, Annalena and Christensen, Heidi},
+  journal={arXiv preprint arXiv:2610.28288},
   year={2026}
 }
 ```
